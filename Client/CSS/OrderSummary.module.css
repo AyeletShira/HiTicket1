@@ -1,0 +1,25 @@
+
+/* // OrderSummary.module.css */
+.summaryContainer {
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 350px;
+  margin-top: 2rem;
+}
+
+.seatsList {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}

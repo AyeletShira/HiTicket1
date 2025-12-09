@@ -1,0 +1,81 @@
+.container {
+  padding: 2rem;
+  direction: rtl;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.heading {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* במה */
+.stage {
+  background-color: rgb(234, 170, 60);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  width: 200px;
+  border-radius: 8px;
+  margin: 1rem auto; /* מרכז אופקית */
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* אולם */
+.hall {
+  display: grid;
+  gap: 4px;
+  background-color: #5eb2ee;
+  color: white;
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 150px;
+  min-height: 150px;
+  position: relative;
+}
+
+.hall:hover {
+  background-color: #aebdcd;
+}
+
+.hallText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+  font-weight: bold;
+  pointer-events: none;
+}
+.continueButton {
+  background-color: #0077cc;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background-color 0.3s ease;
+}
+
+.continueButton:hover {
+  background-color: #005fa3;
+}
+
+.continueButton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  color: #666666;
+}

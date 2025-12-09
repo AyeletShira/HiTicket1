@@ -1,0 +1,70 @@
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #555;
+}
+
+.inputWithIcon {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px 10px;
+  background: #fafafa;
+  transition: border-color 0.3s ease;
+}
+
+.inputWithIcon:focus-within {
+  border-color: #4a90e2;
+  background: #fff;
+}
+
+.icon {
+  color: #999;
+  margin-right: 10px;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: transparent;
+  flex: 1;
+  direction: ltr; /* חשוב למספרים */
+}
+
+.error {
+  margin-top: 4px;
+  color: #d32f2f;
+  font-size: 13px;
+  font-weight: 600;
+}

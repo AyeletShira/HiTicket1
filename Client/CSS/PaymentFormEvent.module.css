@@ -1,0 +1,28 @@
+.container {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  max-width: 400px;
+  font-family: Arial, sans-serif;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin: 0;
+}

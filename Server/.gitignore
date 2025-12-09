@@ -1,0 +1,12 @@
+# קבצי מערכת
+node_modules/
+.env
+*.log
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# קבצי build אם יש
+dist/
+build/

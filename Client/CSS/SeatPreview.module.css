@@ -1,0 +1,45 @@
+.previewBox {
+  position: absolute;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+  padding: 10px;
+  min-width: 150px;
+  direction: rtl;
+  text-align: right;
+  transform: translate(-50%, -100%);
+}
+
+.triangle {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid white;
+  z-index: 1001;
+}
+
+.header {
+  background-color: #2dc2f5;
+  color: white;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 8px 8px 0 0;
+  font-size: 1rem;
+}
+
+.subheader {
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.info {
+  margin-top: 4px;
+  font-size: 0.95rem;
+}

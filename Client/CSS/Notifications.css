@@ -1,0 +1,108 @@
+/* כיוון כללי */
+.notifications-container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  direction: rtl;
+  font-family: sans-serif;
+}
+
+/* כותרת */
+.title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* רשימה כללית */
+.notifications-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* תיבה בודדת */
+.notification-item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  padding: 16px;
+  margin-bottom: 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* טקסט הודעה */
+.message {
+  flex: 1;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* קבוצה אנכית של כפתורים */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* בסיס לכל הכפתורים */
+.buttons button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* כפתור “מאשר” */
+.approve {
+  background-color: #4caf50;  /* ירוק */
+}
+
+/* כפתור “לא מאשר” */
+.reject {
+  background-color: #f44336;  /* אדום */
+}
+.price-input {
+  width: 100%;
+  padding: 6px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+.priceInput {
+  padding: 0.4rem;
+  margin-left: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 120px;
+  font-size: 0.9rem;
+}
+.priceInputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.priceInputWrapper .icon {
+  color: #004999;
+}
+/* מצב של כפתור מאושר מנוטרל */
+.buttons button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* סידור עיצוב נוסף לשדה מחיר */
+.priceInputWrapper {
+  margin-bottom: 6px;
+}
